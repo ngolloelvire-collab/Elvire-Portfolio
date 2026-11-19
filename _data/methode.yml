@@ -1,0 +1,10 @@
+# Les quatre étapes de la méthode, affichées sur l'accueil (le schéma)
+# et sur la page À propos. Gardez des titres courts (un ou deux mots).
+- titre: "Écouter"
+  texte: "Interroger les équipes comme une journaliste : ce qu'elles font vraiment, ce qui bloque, ce qu'elles attendent."
+- titre: "Cadrer"
+  texte: "Transformer ce qui a été dit en périmètre, processus AS‑IS / TO‑BE, user stories et priorités partagées."
+- titre: "Prototyper"
+  texte: "Rendre l'idée tangible vite, souvent avec l'IA ou le no-code, pour décider sur du concret plutôt que sur des slides."
+- titre: "Faire adopter"
+  texte: "Accompagner le changement : former, documenter, mesurer l'usage et ajuster jusqu'à ce que l'outil serve vraiment."

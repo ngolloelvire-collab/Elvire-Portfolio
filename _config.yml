@@ -1,0 +1,75 @@
+# ------------------------------------------------------------
+# Réglages du site — c'est le premier fichier à modifier.
+# Après chaque modification, GitHub reconstruit le site tout seul
+# (comptez 1 à 2 minutes).
+# ------------------------------------------------------------
+
+title: Elvire Ngollo
+tagline: Consultante en transformation digitale
+description: >-
+  Consultante junior en transformation digitale et gestion de projet.
+  Cadrage, AMOA, Agile et IA appliquée, avec un regard de journaliste.
+lang: fr_FR
+
+# Adresse du site.
+# - Site personnel (dépôt nommé VOTRE-PSEUDO.github.io) :
+#     url: "https://VOTRE-PSEUDO.github.io"
+#     baseurl: ""
+# - Site de projet (dépôt nommé par exemple "portfolio") :
+#     url: "https://VOTRE-PSEUDO.github.io"
+#     baseurl: "/portfolio"
+url: "https://ngolloelvire-collab.github.io"
+baseurl: "/Elvire-Portfolio"
+
+# Vos coordonnées publiques (pas de numéro de téléphone sur un site public).
+author:
+  name: Elvire Ngollo
+  email: ngolloelvire@gmail.com
+  linkedin: https://www.linkedin.com/in/elvire-ngollo
+  # Votre photo (portrait) et sa version carrée pour les petits avatars.
+  photo: /assets/images/elvire.jpg
+  avatar: /assets/images/elvire-carre.jpg
+  # Lien vers le CV en PDF : déposez le fichier dans assets/ avec ce nom.
+  cv_pdf: /assets/CV_Elvire_Ngollo.pdf
+
+# Statut affiché sur l'accueil et la page À propos. Mettez false une fois en poste.
+open_to_work: true
+open_to_work_text: Disponible immédiatement, partout en France.
+
+# --- Rien à modifier en dessous, sauf si vous savez ce que vous faites ---
+
+timezone: Europe/Paris
+permalink: /blog/:year/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter_opts:
+    disable: true
+
+collections:
+  projets:
+    output: true
+    permalink: /projets/:name/
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: article }
+  - scope: { path: "", type: projets }
+    values: { layout: projet }
+  - scope: { path: "" }
+    values: { layout: page }
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+feed:
+  path: blog/feed.xml
+
+exclude:
+  - README.md
+  - modeles/
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - .gitignore

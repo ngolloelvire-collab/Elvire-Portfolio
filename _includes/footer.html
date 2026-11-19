@@ -1,0 +1,27 @@
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-cta">
+      <svg class="avion" viewBox="0 0 220 140" aria-hidden="true">
+        <path class="avion-trace" d="M8 128 C 40 120, 50 80, 90 92 S 120 120, 140 80"/>
+        <path class="avion-corps" d="M212 14 L 120 64 L 150 72 Z"/>
+        <path class="avion-aile" d="M212 14 L 150 72 L 160 104 Z"/>
+      </svg>
+      <h2>Un poste, une mission, une question&nbsp;?</h2>
+      <p>Je réponds à tous les messages sous 48&nbsp;heures.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="mailto:{{ site.author.email }}">Écrire un e-mail</a>
+        <a class="btn btn-ghost" href="{{ site.author.linkedin }}" rel="me noopener" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <nav aria-label="Pied de page">
+        <a href="{{ '/projets/' | relative_url }}">Projets</a>
+        <a href="{{ '/blog/' | relative_url }}">Blog</a>
+        <a href="{{ '/cv/' | relative_url }}">CV</a>
+        <a href="{{ '/a-propos/' | relative_url }}">À propos</a>
+        <a href="{{ '/blog/feed.xml' | relative_url }}">Flux RSS</a>
+      </nav>
+      <p>© {{ 'now' | date: '%Y' }} {{ site.author.name }}</p>
+    </div>
+  </div>
+</footer>

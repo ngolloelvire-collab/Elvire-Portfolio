@@ -1,0 +1,20 @@
+{%- assign limite = include.limite | default: 1000 -%}
+{%- if include.articles.size > 0 -%}
+<ul class="liste-articles">
+  {%- for post in include.articles limit: limite -%}
+  {%- assign mots = post.content | number_of_words -%}
+  {%- assign minutes = mots | divided_by: 200 | at_least: 1 -%}
+  <li>
+    <a href="{{ post.url | relative_url }}"{% if post.illustration %} class="avec-illu"{% endif %}>
+      {% if post.illustration %}<span class="la-illu">{% include illustration.html nom=post.illustration %}</span>{% endif %}
+      <time datetime="{{ post.date | date_to_xmlschema }}">{% include date.html d=post.date %}</time>
+      <span class="la-titre">{{ post.title }}</span>
+      {% if post.description %}<span class="la-desc">{{ post.description }}</span>{% endif %}
+      <span class="la-temps">{{ minutes }} min</span>
+    </a>
+  </li>
+  {%- endfor -%}
+</ul>
+{%- else -%}
+<p class="vide">Aucun article pour l'instant. Le premier arrive bientôt.</p>
+{%- endif -%}

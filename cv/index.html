@@ -1,0 +1,87 @@
+---
+layout: default
+title: CV
+description: "CV d'Elvire Ngollo, consultante junior en transformation digitale et gestion de projet."
+body_class: is-cv
+---
+{%- assign cv = site.data.cv -%}
+{%- assign pdf_present = false -%}
+{%- for f in site.static_files -%}{%- if f.path == site.author.cv_pdf -%}{%- assign pdf_present = true -%}{%- endif -%}{%- endfor -%}
+
+<div class="wrap cv">
+  <header class="cv-head">
+    <div>
+      <h1>{{ site.author.name }}</h1>
+      <p class="cv-titre">{{ cv.titre }}</p>
+      <p class="cv-spe">{{ cv.specialites }}</p>
+    </div>
+    <div class="actions no-print">
+      {% if pdf_present %}<a class="btn btn-primary" href="{{ site.author.cv_pdf | relative_url }}" download>Télécharger le PDF</a>{% endif %}
+      <button type="button" class="btn {% if pdf_present %}btn-ghost{% else %}btn-primary{% endif %}" data-imprimer>Imprimer cette page</button>
+    </div>
+  </header>
+
+  <div class="cv-grille">
+    <aside class="cv-cote">
+      <section>
+        <h2>Contact</h2>
+        <ul class="cv-liste">
+          <li><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></li>
+          <li><a href="{{ site.author.linkedin }}" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li>Mobile partout en France</li>
+        </ul>
+      </section>
+      {% for g in cv.competences %}
+      <section>
+        <h2>{{ g.groupe }}</h2>
+        <ul class="puces">{% for i in g.items %}<li>{{ i }}</li>{% endfor %}</ul>
+      </section>
+      {% endfor %}
+      <section>
+        <h2>Langues</h2>
+        <ul class="cv-liste">{% for l in cv.langues %}<li><strong>{{ l.langue }}</strong> {% include texte.html t=l.niveau %}</li>{% endfor %}</ul>
+      </section>
+      <section>
+        <h2>Certifications</h2>
+        <ul class="cv-liste">{% for c in cv.certifications %}<li>{{ c }}</li>{% endfor %}</ul>
+      </section>
+    </aside>
+
+    <div class="cv-principal">
+      <section>
+        <h2>Profil</h2>
+        <p class="cv-profil">{{ cv.profil }}</p>
+      </section>
+
+      <section>
+        <h2>Expériences</h2>
+        <ol class="frise">
+          {% for e in cv.experiences %}
+          <li>
+            <div class="frise-tete">
+              <h3>{{ e.poste }}, {{ e.entreprise }}</h3>
+              <p class="frise-dates">{% include texte.html t=e.dates %}</p>
+            </div>
+            <p class="frise-contexte">{{ e.contexte }}</p>
+            <ul>{% for pt in e.points %}<li>{% include texte.html t=pt %}</li>{% endfor %}</ul>
+          </li>
+          {% endfor %}
+        </ol>
+      </section>
+
+      <section>
+        <h2>Formation</h2>
+        <ul class="formation">
+          {% for f in cv.formation %}
+          <li><strong>{{ f.diplome }}</strong><span>{{ f.ecole }}</span><span class="frise-dates">{{ f.dates }}</span></li>
+          {% endfor %}
+        </ul>
+      </section>
+
+      <section class="no-print">
+        <h2>Projets</h2>
+        <p>Le détail de mes projets, avec livrables et démarche, est sur la <a href="{{ '/projets/' | relative_url }}">page Projets</a>.</p>
+      </section>
+    </div>
+  </div>
+</div>

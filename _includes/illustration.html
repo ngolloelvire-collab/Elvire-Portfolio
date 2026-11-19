@@ -1,0 +1,48 @@
+{%- comment -%}
+  Illustrations des articles. Dans un article, ajoutez par exemple
+  « illustration: amoa » dans l'en-tête. Valeurs : lisible, amoa, idee, ia.
+{%- endcomment -%}
+<div class="illu illu-{{ include.nom }}">
+{%- case include.nom -%}
+{%- when 'lisible' -%}
+  <svg viewBox="0 0 600 340" aria-hidden="true">
+    <path class="i-trait" d="M70 190 C 60 120, 150 110, 140 170 S 60 250, 110 230 S 210 120, 180 200 S 120 270, 170 250 C 210 235, 215 200, 240 190"/>
+    <path class="i-fleche" d="M262 190 H 318" marker-end="url(#lis-f)"/>
+    <defs><marker id="lis-f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="i-plein" d="M0 0L10 5L0 10z"/></marker></defs>
+    <rect class="i-papier" x="340" y="80" width="200" height="220" rx="18"/>
+    <rect class="i-rose" x="366" y="108" width="148" height="34" rx="17"/>
+    <rect class="i-ligne-pleine" x="366" y="164" width="112" height="10" rx="5"/>
+    <rect class="i-ligne-pleine" x="366" y="186" width="132" height="10" rx="5"/>
+    <rect class="i-ligne-pleine" x="366" y="208" width="92" height="10" rx="5"/>
+    <circle class="i-accent" cx="378" cy="258" r="12"/><path class="i-trait-fin" d="M390 258 H 432"/><circle class="i-vide" cx="444" cy="258" r="12"/><path class="i-trait-fin" d="M456 258 H 488"/><circle class="i-vide" cx="500" cy="258" r="12"/>
+    <path class="i-etoile" d="M552 52 C 553 62, 556 65, 566 66 C 556 67, 553 70, 552 80 C 551 70, 548 67, 538 66 C 548 65, 551 62, 552 52 Z"/>
+    <path class="i-etoile i-etoile-p" d="M64 60 C 65 66, 67 68, 73 69 C 67 70, 65 72, 64 78 C 63 72, 61 70, 55 69 C 61 68, 63 66, 64 60 Z"/>
+  </svg>
+{%- when 'amoa' -%}
+  <svg viewBox="0 10 600 270" aria-hidden="true">
+    <path class="i-rose" d="M50 90 h170 a26 26 0 0 1 26 26 v76 a26 26 0 0 1 -26 26 h-110 l-34 28 v-28 h-26 a26 26 0 0 1 -26 -26 v-76 a26 26 0 0 1 26 -26 z"/>
+    <rect class="i-ligne-pleine" x="76" y="122" width="118" height="10" rx="5"/><rect class="i-ligne-pleine" x="76" y="144" width="142" height="10" rx="5"/><rect class="i-ligne-pleine" x="76" y="166" width="90" height="10" rx="5"/>
+    <path class="i-papier" d="M550 90 h-170 a26 26 0 0 0 -26 26 v76 a26 26 0 0 0 26 26 h110 l34 28 v-28 h26 a26 26 0 0 0 26 -26 v-76 a26 26 0 0 0 -26 -26 z"/>
+    <path class="i-trait" d="M420 128 l-24 26 l24 26 M480 128 l24 26 l-24 26 M462 120 l-26 68"/>
+    <path class="i-pointille" d="M246 150 C 270 150, 270 110, 300 110 M354 150 C 330 150, 330 110, 300 110"/>
+    <circle class="i-accent" cx="300" cy="96" r="34"/>
+    <circle class="i-papier-sans" cx="300" cy="86" r="10"/><path class="i-papier-sans" d="M280 116 a20 16 0 0 1 40 0 z"/>
+    <path class="i-etoile" d="M300 22 C 301 32, 304 35, 314 36 C 304 37, 301 40, 300 50 C 299 40, 296 37, 286 36 C 296 35, 299 32, 300 22 Z"/>
+  </svg>
+{%- when 'ia' -%}
+  <svg viewBox="0 0 600 340" aria-hidden="true">
+    <rect class="i-papier" x="150" y="60" width="300" height="220" rx="22"/>
+    <rect class="i-rose" x="178" y="92" width="150" height="34" rx="17"/>
+    <rect class="i-accent" x="272" y="146" width="150" height="34" rx="17"/>
+    <rect class="i-rose" x="178" y="200" width="110" height="34" rx="17"/>
+    <path class="i-etoile" d="M480 70 C 482 88, 488 94, 506 96 C 488 98, 482 104, 480 122 C 478 104, 472 98, 454 96 C 472 94, 478 88, 480 70 Z"/>
+    <path class="i-etoile i-etoile-p" d="M118 220 C 119 230, 122 233, 132 234 C 122 235, 119 238, 118 248 C 117 238, 114 235, 104 234 C 114 233, 117 230, 118 220 Z"/>
+  </svg>
+{%- else -%}
+  <svg viewBox="0 0 600 340" aria-hidden="true">
+    <circle class="i-rose" cx="300" cy="150" r="80"/>
+    <path class="i-trait" d="M300 110 v34 M300 160 v8 M270 250 h60 M276 272 h48"/>
+    <path class="i-etoile" d="M420 70 C 422 88, 428 94, 446 96 C 428 98, 422 104, 420 122 C 418 104, 412 98, 394 96 C 412 94, 418 88, 420 70 Z"/>
+  </svg>
+{%- endcase -%}
+</div>

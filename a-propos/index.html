@@ -1,0 +1,37 @@
+---
+layout: default
+title: À propos
+description: "Le parcours d'Elvire Ngollo, de la rédaction de CRTV News au conseil en transformation digitale."
+body_class: is-apropos
+---
+<div class="wrap apropos">
+  <header class="apropos-head">
+    <div class="portrait" aria-hidden="true">
+      {%- if site.author.photo -%}<img src="{{ site.author.photo | relative_url }}" alt="">{%- else -%}<span>EN</span>{%- endif -%}
+    </div>
+    <div>
+      <h1>De la salle de rédaction aux ateliers de cadrage</h1>
+      {% if site.open_to_work %}<p class="dispo"><span class="dispo-dot" aria-hidden="true"></span>{{ site.open_to_work_text }}</p>{% endif %}
+    </div>
+  </header>
+
+  <div class="prose">
+    <p>J'ai commencé ma carrière comme journaliste, à Yaoundé, à la rédaction de CRTV News. J'y ai appris trois choses qui me servent tous les jours : écouter avant de conclure, vérifier avant d'affirmer, et expliquer simplement ce qui est compliqué.</p>
+    <p>En arrivant en France, j'ai rejoint IDRAC Business School puis Grenoble École de Management, en master Management des stratégies digitales. En alternance, j'ai cadré des solutions omnicanales pour plus de 200 clients B2B chez Olio Benvenuti, puis piloté des projets digitaux chez Tempo One, de la refonte d'un site au déploiement d'un produit.</p>
+    <p>Aujourd'hui, je cherche un poste de consultante junior en transformation digitale, en cabinet ou en entreprise. Ce qui m'intéresse, c'est le moment où un besoin encore flou devient un projet clair, puis un outil que les équipes utilisent vraiment. Et l'IA a changé ce moment : on peut désormais prototyper en quelques jours ce qui demandait des semaines de spécifications.</p>
+  </div>
+
+  <section class="apropos-methode">
+    <h2>Ma façon de travailler</h2>
+    <ol class="methode methode-verticale">
+      {% for etape in site.data.methode %}
+      <li class="etape"><span class="etape-noeud" aria-hidden="true"></span><h3>{{ etape.titre }}</h3><p>{{ etape.texte }}</p></li>
+      {% endfor %}
+    </ol>
+  </section>
+
+  <section class="apropos-contact">
+    <h2>Me contacter</h2>
+    <p>Le plus simple est un e-mail à <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a> ou un message sur <a href="{{ site.author.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>.</p>
+  </section>
+</div>

@@ -1,0 +1,30 @@
+---
+title: Projets
+intro: "Des cas concrets de cadrage, de pilotage et d'IA appliquée : le problème, ma démarche, les livrables et ce que j'en ai appris."
+---
+{%- assign projets = site.projets | sort: 'ordre' -%}
+{%- assign themes = "" | split: "" -%}
+{%- for p in projets -%}{%- assign themes = themes | concat: p.themes -%}{%- endfor -%}
+{%- assign themes = themes | uniq | sort -%}
+
+<div class="filtres" role="group" aria-label="Filtrer les projets par thème" hidden>
+  <button type="button" class="filtre" aria-pressed="true" data-filtre="tous">Tous</button>
+  {% for t in themes %}<button type="button" class="filtre" aria-pressed="false" data-filtre="{{ t | slugify: 'latin' }}">{{ t }}</button>{% endfor %}
+</div>
+
+<ul class="grille-projets">
+  {% for p in projets %}
+  <li class="tuile" data-themes="{% for t in p.themes %}{{ t | slugify: 'latin' }} {% endfor %}">
+    <a href="{{ p.url | relative_url }}">
+      {% include couverture.html projet=p %}
+      <div class="tuile-texte">
+        <p class="statut statut-{{ p.statut | slugify: 'latin' }}">{{ p.statut }}</p>
+        <h2>{{ p.title }}</h2>
+        <p>{{ p.resume }}</p>
+        <p class="outils">{{ p.outils | join: ', ' }}</p>
+      </div>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+<p class="vide" data-vide hidden>Aucun projet sur ce thème pour l'instant.</p>

@@ -1,212 +1,85 @@
-<!doctype html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#172e24">
-  <meta name="description" content="Portfolio d'Elvire Ngollo — consultante junior en transformation digitale, gestion de projet et IA appliquée.">
-  <title>Elvire Ngollo — Transformation digitale</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="noise"></div>
-  <header class="nav-wrap">
-    <nav class="nav" aria-label="Navigation principale">
-      <a class="brand" href="#accueil" aria-label="Accueil">
-        <span class="brand-mark">E</span>
-        <span>ELVIRE NGOLLO</span>
-      </a>
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span>
-      </button>
-      <div class="nav-links" id="nav-links">
-        <a href="#projets">Projets</a>
-        <a href="#ecriture">Écriture</a>
-        <a href="#parcours">À propos</a>
-        <a class="nav-contact" href="mailto:ngolloelvire@gmail.com">Me contacter <span>↗</span></a>
+---
+layout: default
+body_class: is-home
+---
+<section class="hero">
+  <div class="wrap hero-grille">
+    <div class="hero-texte">
+      <p class="hero-intro">
+        {{ site.author.name }}, consultante en transformation digitale
+        {% if site.open_to_work %}<span class="dispo"><span class="dispo-dot" aria-hidden="true"></span>{{ site.open_to_work_text }}</span>{% endif %}
+      </p>
+      <h1 class="hero-title">Rendre la transformation lisible.</h1>
+      <p class="hero-lede">J'aide les équipes à passer d'un besoin flou à un projet qui tourne : je cadre, je pilote et je prototype avec l'IA. Avant le conseil, j'étais journaliste, et c'est toujours ma première compétence : poser les bonnes questions.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="{{ '/projets/' | relative_url }}">Voir mes projets</a>
+        <a class="btn btn-ghost" href="{{ '/cv/' | relative_url }}">Lire mon CV</a>
       </div>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" id="accueil">
-      <div class="hero-copy">
-        <p class="eyebrow"><span></span> Disponible pour une alternance / poste junior</p>
-        <h1>Je rends la <em>transformation</em> lisible.</h1>
-        <p class="hero-intro">Consultante junior en transformation digitale, je cadre, pilote et rends concrets les projets qui améliorent l'expérience client.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projets">Découvrir mes projets <span>↓</span></a>
-          <a class="text-link" href="https://medium.com/@ngolloelvire" target="_blank" rel="noreferrer">Lire mes articles <span>↗</span></a>
-        </div>
-      </div>
-      <div class="hero-visual" aria-label="Domaines d'expertise">
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="core">
-          <span>Transformation</span>
-          <strong>+ IA</strong>
-        </div>
-        <span class="tag tag-one">AMOA</span>
-        <span class="tag tag-two">EXPERIENCE CLIENT</span>
-        <span class="tag tag-three">AGILE</span>
-        <span class="tag tag-four">DATA</span>
-      </div>
-      <div class="hero-foot">
-        <span>Basée en France</span>
-        <span>Retail · E-commerce · Luxe</span>
-        <span>Français · Anglais</span>
-      </div>
-    </section>
-
-    <section class="statement">
-      <p class="section-kicker">Mon approche</p>
-      <p class="statement-copy">Ma plume de journaliste, mon expérience en e-commerce et ma pratique du pilotage de projet se rencontrent autour d'une même mission :</p>
-      <h2>Transformer une idée complexe en <em>solution concrète.</em></h2>
-    </section>
-
-    <section class="projects section" id="projets">
-      <div class="section-heading">
-        <div>
-          <p class="section-kicker">Sélection 2026—2027</p>
-          <h2>Projets & réalisations</h2>
-        </div>
-        <p>Des livrables conçus pour résoudre des problèmes métiers, pas seulement pour présenter des outils.</p>
-      </div>
-
-      <div class="project-grid">
-        <article class="project-card project-featured">
-          <div class="project-top">
-            <span class="project-number">01</span>
-            <span class="project-type">Cadrage & AMOA</span>
-          </div>
-          <div class="project-art crm-art">
-            <div class="art-panel">
-              <span class="art-label">PARCOURS DE CLIENT</span>
-              <div class="journey">
-                <span>Besoin</span><i></i><span>Choix</span><i></i><span>Achat</span><i></i><span>Fidélité</span>
-              </div>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>Déploiement CRM pour une PME retail</h3>
-            <p>Un cadrage de bout en bout pour unifier les ventes en boutique et en ligne.</p>
-            <div class="tags"><span>BPMN</span><span>User stories</span><span>RACI</span></div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-top">
-            <span class="project-number">02</span>
-            <span class="project-type">Prototype IA</span>
-          </div>
-          <div class="project-art ai-art">
-            <div class="terminal-card">
-              <div class="terminal-dots"><i></i><i></i><i></i></div>
-              <p><span>›</span> Analyser la demande client</p>
-              <p><span>›</span> Qualifier le besoin</p>
-              <p class="typing"><span>›</span> Proposer une réponse_</p>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>Assistant IA pour les demandes e-commerce</h3>
-            <p>Cartographie du processus, cas d'usage, prototype no-code et analyse des risques.</p>
-            <div class="tags"><span>IA appliquée</span><span>No-code</span><span>RGPD</span></div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-top">
-            <span class="project-number">03</span>
-            <span class="project-type">Data & BI</span>
-          </div>
-          <div class="project-art data-art">
-            <div class="chart">
-              <div class="bar" style="--h:42%"></div>
-              <div class="bar" style="--h:68%"></div>
-              <div class="bar" style="--h:55%"></div>
-              <div class="bar" style="--h:86%"></div>
-              <div class="bar" style="--h:72%"></div>
-              <div class="bar" style="--h:96%"></div>
-            </div>
-            <div class="chart-insight"><strong>+24%</strong><span>potentiel identifié</span></div>
-          </div>
-          <div class="project-info">
-            <h3>Tableau de bord e-commerce</h3>
-            <p>Six indicateurs clés transformés en trois constats et recommandations actionnables.</p>
-            <div class="tags"><span>Looker Studio</span><span>Excel</span><span>KPI</span></div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="writing section" id="ecriture">
-      <div class="section-heading">
-        <div>
-          <p class="section-kicker">Notes & analyses</p>
-          <h2>Transformer pour comprendre</h2>
-        </div>
-        <a class="text-link" href="https://medium.com/@ngolloelvire" target="_blank" rel="noreferrer">Tous les articles <span>↗</span></a>
-      </div>
-      <div class="articles">
-        <a class="article" href="https://medium.com/@ngolloelvire" target="_blank" rel="noreferrer">
-          <span class="article-index">01</span>
-          <div><p>Transformation digitale</p><h3>The Art of Digital Storytelling: How Brands Capture Their Audiences Online?</h3></div>
-          <span class="article-arrow">↗</span>
-        </a>
-        <a class="article" href="https://medium.com/@ngolloelvire" target="_blank" rel="noreferrer">
-          <span class="article-index">02</span>
-          <div><p>IA & création</p><h3>Artificial intelligence and content creation: Threat or opportunity for creators?</h3></div>
-          <span class="article-arrow">↗</span>
-        </a>
-        <a class="article" href="https://medium.com/@ngolloelvire" target="_blank" rel="noreferrer">
-          <span class="article-index">03</span>
-          <div><p>Sociétés numériques</p><h3>AT Protocol: Pioneering the Decentralized Social Media Revolution</h3></div>
-          <span class="article-arrow">↗</span>
-        </a>
-      </div>
-    </section>
-
-    <section class="about section" id="parcours">
-      <div class="about-visual">
-        <div class="portrait">
-          <span class="portrait-sun"></span>
-          <div class="monogram">EN</div>
-          <p>Journaliste devenue<br>consultante digitale.</p>
-        </div>
-      </div>
-      <div class="about-copy">
-        <p class="section-kicker">Mon parcours</p>
-        <h2>Une idée simple : rendre les projets compréhensibles.</h2>
-        <p>Diplômée du Master Management des stratégies digitales de Grenoble École de Management, j'ai construit mon parcours entre le média, le pilotage de projets digitaux et l'e-commerce.</p>
-        <p>Cette diversité me permet de poser les bonnes questions, de structurer les besoins et de faire le lien entre équipes métier, utilisateurs et solutions techniques.</p>
-        <div class="skill-list">
-          <div><span>01</span><strong>Cadrage & AMOA</strong></div>
-          <div><span>02</span><strong>Gestion de projet Agile</strong></div>
-          <div><span>03</span><strong>Expérience client</strong></div>
-          <div><span>04</span><strong>Data & IA appliquée</strong></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact">
-      <p class="section-kicker">Échangeons</p>
-      <h2>Un projet à cadrer,<br>une mission à <em>construire.</em></h2>
-      <a class="button button-light" href="mailto:ngolloelvire@gmail.com">ngolloelvire@gmail.com <span>↗</span></a>
-    </section>
-  </main>
-
-  <footer>
-    <a class="brand footer-brand" href="#accueil"><span class="brand-mark">E</span><span>ELVIRE NGOLLO</span></a>
-    <div class="footer-links">
-      <a href="https://www.linkedin.com/in/elvire-ngollo" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-      <a href="https://medium.com/@ngolloelvire" target="_blank" rel="noreferrer">Medium ↗</a>
-      <a href="mailto:ngolloelvire@gmail.com">Email ↗</a>
     </div>
-    <p>© 2026 — Portfolio personnel</p>
-  </footer>
-  <script src="script.js"></script>
-</body>
-</html>
+    {% if site.author.photo %}
+    <figure class="hero-photo">
+      <svg class="hero-forme" viewBox="0 0 400 480" aria-hidden="true"><path d="M60 70 C 140 -10, 330 10, 370 130 C 410 250, 380 420, 250 460 C 120 500, 10 400, 20 260 C 26 170, 10 120, 60 70 Z"/></svg>
+      <img src="{{ site.author.photo | relative_url }}" alt="Portrait d'{{ site.author.name }}" width="471" height="625">
+      <svg class="etincelle etincelle-1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0 C 13 8, 16 11, 24 12 C 16 13, 13 16, 12 24 C 11 16, 8 13, 0 12 C 8 11, 11 8, 12 0 Z"/></svg>
+      <svg class="etincelle etincelle-2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0 C 13 8, 16 11, 24 12 C 16 13, 13 16, 12 24 C 11 16, 8 13, 0 12 C 8 11, 11 8, 12 0 Z"/></svg>
+      <figcaption class="hero-badge">Ex-journaliste, aujourd'hui en conseil</figcaption>
+    </figure>
+    {% endif %}
+  </div>
+
+  <div class="wrap">
+    <h2 class="sr-only">Ma méthode en quatre étapes</h2>
+    <ol class="methode">
+      {% for etape in site.data.methode %}
+      <li class="etape" style="--i: {{ forloop.index0 }}">
+        <span class="etape-noeud" aria-hidden="true"></span>
+        <h3>{{ etape.titre }}</h3>
+        <p>{{ etape.texte }}</p>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+{%- assign projets = site.projets | sort: 'ordre' -%}
+{%- assign vedette = projets | first -%}
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Projets choisis</h2>
+      <a class="lien" href="{{ '/projets/' | relative_url }}">Tous les projets</a>
+    </div>
+
+    <a class="vedette" href="{{ vedette.url | relative_url }}">
+      {% include couverture.html projet=vedette %}
+      <div class="vedette-texte">
+        <p class="statut statut-{{ vedette.statut | slugify: 'latin' }}">{{ vedette.statut }}</p>
+        <h3>{{ vedette.title }}</h3>
+        <p>{{ vedette.resume }}</p>
+        <p class="outils">{{ vedette.outils | join: ', ' }}</p>
+      </div>
+    </a>
+
+    <ul class="liste-projets">
+      {% for p in projets offset: 1 limit: 3 %}
+      <li>
+        <a href="{{ p.url | relative_url }}">
+          <span class="lp-titre">{{ p.title }}</span>
+          <span class="lp-resume">{{ p.resume }}</span>
+          <span class="statut statut-{{ p.statut | slugify: 'latin' }}">{{ p.statut }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section section-blog">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Derniers articles</h2>
+      <a class="lien" href="{{ '/blog/' | relative_url }}">Tout le blog</a>
+    </div>
+    {% include liste-articles.html articles=site.posts limite=3 %}
+  </div>
+</section>

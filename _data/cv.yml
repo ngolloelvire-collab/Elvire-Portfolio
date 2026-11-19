@@ -1,0 +1,69 @@
+# ------------------------------------------------------------
+# Contenu de la page CV. Modifiez le texte entre guillemets.
+# Tout ce qui est entre [crochets] s'affiche surligné en jaune
+# sur le site : remplacez-le par vos vrais chiffres, ou reformulez
+# la ligne sans chiffre. Ne laissez aucun crochet en ligne.
+# ------------------------------------------------------------
+
+titre: "Consultante junior Transformation digitale & Gestion de projet"
+specialites: "AMOA, Agile (PSM I), IA appliquée, retail et expérience client"
+
+profil: >-
+  Diplômée du master Management des stratégies digitales de Grenoble École de
+  Management, j'ai cadré et piloté des projets digitaux en alternance : refonte
+  de site, déploiement produit, parcours omnicanaux pour plus de 200 clients B2B.
+  Ancienne journaliste, je sais recueillir un besoin, synthétiser et rendre une
+  transformation lisible. Je prototype aussi des outils avec l'IA.
+
+experiences:
+  - poste: "Chargée de projets digitaux"
+    entreprise: "Tempo One"
+    contexte: "Alternance, Marseille"
+    dates: "nov. 2025 – [oct.] 2026"
+    points:
+      - "**Cadrage de la refonte du site vitrine** : recueil des besoins auprès de [6] interlocuteurs métier, rédaction de [25] user stories et spécifications, analyse d'impacts."
+      - "**Pilotage du projet Wantaid jusqu'au déploiement** : planning, suivi de [12] livrables, animation de [8] ateliers de cadrage avec l'équipe technique."
+      - "**Performance digitale** : analyse Google Search Console et [5] recommandations mises en œuvre, soit [+20 %] de clics organiques."
+  - poste: "Chargée de projet e-commerce & expérience client"
+    entreprise: "Olio Benvenuti"
+    contexte: "Stage alterné, Grenoble"
+    dates: "nov. 2024 – juin 2025"
+    points:
+      - "**Solutions omnicanales** cadrées pour plus de 200 clients B2B, du diagnostic à la recommandation."
+      - "**Diagnostic des parcours e-commerce** et benchmark de [8] concurrents : [10] recommandations, dont [4] mises en œuvre."
+      - "**Pilotage de la plateforme** : back-office ([300] références) et suivi opérationnel."
+  - poste: "Chargée de projets médias"
+    entreprise: "CRTV News"
+    contexte: "Yaoundé"
+    dates: "juil. – oct. 2023"
+    points:
+      - "Coordination de [4] projets transverses entre rédaction, technique et production, livrés dans les délais."
+
+formation:
+  - diplome: "Master Management des stratégies digitales"
+    ecole: "Grenoble École de Management"
+    dates: "2025 – 2026"
+  - diplome: "Ingénierie d'affaires"
+    ecole: "IDRAC Business School"
+    dates: "2024 – 2025"
+  - diplome: "Licence Information et communication, option journalisme"
+    ecole: "ESSTIC, Yaoundé"
+    dates: "2020 – 2023"
+
+competences:
+  - groupe: "Gestion de projet"
+    items: ["Cadrage", "Expression de besoin", "AMOA", "Agile / Scrum", "User stories", "Backlog", "PMO et reporting", "Conduite du changement"]
+  - groupe: "Outils"
+    items: ["Jira", "Azure DevOps", "Confluence", "Trello", "Excel (TCD)", "PowerPoint", "Google Search Console", "WordPress"]
+  - groupe: "IA et no-code"
+    items: ["Lovable", "ChatGPT", "Claude", "Prototypage d'outils internes"]
+
+langues:
+  - langue: "Français"
+    niveau: "Langue maternelle"
+  - langue: "Anglais"
+    niveau: "C1 [score TOEIC]"
+
+certifications:
+  - "Professional Scrum Master I (PSM I)"
+  - "GEM Business English Communicator"

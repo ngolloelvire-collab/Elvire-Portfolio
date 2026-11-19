@@ -1,0 +1,40 @@
+---
+layout: default
+body_class: is-projet
+---
+<article class="projet">
+  <header class="wrap projet-head">
+    <a class="back" href="{{ '/projets/' | relative_url }}">Tous les projets</a>
+    <p class="statut statut-{{ page.statut | slugify: 'latin' }}">{{ page.statut }}</p>
+    <h1>{{ page.title }}</h1>
+    <p class="lede">{{ page.resume }}</p>
+    <dl class="fiche">
+      {% if page.role %}<div><dt>Mon rôle</dt><dd>{{ page.role }}</dd></div>{% endif %}
+      {% if page.periode %}<div><dt>Période</dt><dd>{{ page.periode }}</dd></div>{% endif %}
+      {% if page.outils %}<div><dt>Outils</dt><dd>{{ page.outils | join: ', ' }}</dd></div>{% endif %}
+      {% if page.themes %}<div><dt>Thèmes</dt><dd>{{ page.themes | join: ', ' }}</dd></div>{% endif %}
+    </dl>
+    {% if page.liens %}
+    <div class="actions">
+      {% for l in page.liens %}<a class="btn {% if forloop.first %}btn-primary{% else %}btn-ghost{% endif %}" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.texte }}</a>{% endfor %}
+    </div>
+    {% endif %}
+  </header>
+  <div class="wrap projet-cover">{% include couverture.html projet=page %}</div>
+  <div class="wrap"><div class="prose prose-flush">
+    {{ content }}
+  </div></div>
+  {%- assign tous = site.projets | sort: 'ordre' -%}
+  {%- for p in tous -%}{%- if p.url == page.url -%}{%- assign idx = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+  {%- assign suivant_idx = idx | plus: 1 -%}
+  {%- if suivant_idx >= tous.size -%}{%- assign suivant_idx = 0 -%}{%- endif -%}
+  {%- assign suivant = tous[suivant_idx] -%}
+  {% if suivant and suivant.url != page.url %}
+  <nav class="wrap next-projet" aria-label="Projet suivant">
+    <a href="{{ suivant.url | relative_url }}">
+      <span>Projet suivant</span>
+      <strong>{{ suivant.title }}</strong>
+    </a>
+  </nav>
+  {% endif %}
+</article>

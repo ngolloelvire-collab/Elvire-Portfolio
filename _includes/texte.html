@@ -1,0 +1,5 @@
+{%- comment -%}
+  Affiche un court texte : **gras** en Markdown, et tout ce qui est entre [crochets]
+  surligné en jaune (à compléter). Usage : {% include texte.html t=ma_variable %}
+{%- endcomment -%}
+{{- include.t | markdownify | remove: '<p>' | remove: '</p>' | strip | replace: '[', '<mark class="a-completer">' | replace: ']', '</mark>' -}}

@@ -1,0 +1,33 @@
+---
+layout: default
+body_class: is-article
+---
+{%- assign mots = content | number_of_words -%}
+{%- assign minutes = mots | divided_by: 200 | at_least: 1 -%}
+<div class="progress" aria-hidden="true"><span></span></div>
+<article class="article">
+  <header class="wrap article-head">
+    <a class="back" href="{{ '/blog/' | relative_url }}">Tous les articles</a>
+    <h1>{{ page.title }}</h1>
+    {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
+    <p class="article-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{% include date.html d=page.date %}</time>
+      <span>{{ minutes }} min de lecture</span>
+      {% for tag in page.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
+    </p>
+  </header>
+  {% if page.illustration %}<div class="wrap article-illu">{% include illustration.html nom=page.illustration %}</div>{% endif %}
+  <div class="wrap prose">
+    {{ content }}
+  </div>
+  <footer class="wrap article-foot">
+    <div class="author">
+      {% if site.author.avatar %}<img class="avatar" src="{{ site.author.avatar | relative_url }}" alt="" width="52" height="52">{% else %}<span class="avatar" aria-hidden="true">EN</span>{% endif %}
+      <p><strong>{{ site.author.name }}</strong> est consultante junior en transformation digitale et ancienne journaliste. <a href="{{ '/a-propos/' | relative_url }}">En savoir plus</a></p>
+    </div>
+    <nav class="pager" aria-label="Autres articles">
+      {% if page.previous %}<a class="pager-prev" href="{{ page.previous.url | relative_url }}"><span>Article précédent</span>{{ page.previous.title }}</a>{% endif %}
+      {% if page.next %}<a class="pager-next" href="{{ page.next.url | relative_url }}"><span>Article suivant</span>{{ page.next.title }}</a>{% endif %}
+    </nav>
+  </footer>
+</article>

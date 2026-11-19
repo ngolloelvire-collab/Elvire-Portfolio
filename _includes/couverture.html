@@ -1,0 +1,40 @@
+{%- comment -%}
+  Couverture d'un projet. Si le projet a une "image", on l'affiche.
+  Sinon, un schéma abstrait selon "motif" : flux, tableau, conversation, barres.
+{%- endcomment -%}
+{%- assign p = include.projet -%}
+<div class="cover cover-{{ p.motif | default: 'flux' }}">
+  {%- if p.image -%}
+    <img src="{{ p.image | relative_url }}" alt="{{ p.image_alt | default: p.title }}" loading="lazy">
+  {%- elsif p.motif == 'tableau' -%}
+    <svg viewBox="0 0 400 250" aria-hidden="true">
+      <rect class="c-panel" x="40" y="40" width="96" height="170" rx="6"/><rect class="c-panel" x="152" y="40" width="96" height="170" rx="6"/><rect class="c-panel" x="264" y="40" width="96" height="170" rx="6"/>
+      <rect class="c-card" x="52" y="62" width="72" height="26" rx="4"/><rect class="c-card" x="52" y="98" width="72" height="26" rx="4"/><rect class="c-card" x="52" y="134" width="72" height="26" rx="4"/>
+      <rect class="c-card c-hi" x="164" y="62" width="72" height="26" rx="4"/><rect class="c-card" x="164" y="98" width="72" height="26" rx="4"/>
+      <rect class="c-card" x="276" y="62" width="72" height="26" rx="4"/>
+      <path class="c-line" d="M124 111 C 140 111, 148 75, 164 75" marker-end="url(#fl)"/>
+      <defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="c-dot" d="M0 0L10 5L0 10z"/></marker></defs>
+    </svg>
+  {%- elsif p.motif == 'conversation' -%}
+    <svg viewBox="0 0 400 250" aria-hidden="true">
+      <rect class="c-panel" x="70" y="42" width="190" height="42" rx="21"/>
+      <rect class="c-card c-hi" x="140" y="100" width="190" height="42" rx="21"/>
+      <rect class="c-panel" x="70" y="158" width="150" height="42" rx="21"/>
+      <circle class="c-dot" cx="98" cy="179" r="4"/><circle class="c-dot" cx="114" cy="179" r="4"/><circle class="c-dot" cx="130" cy="179" r="4"/>
+    </svg>
+  {%- elsif p.motif == 'barres' -%}
+    <svg viewBox="0 0 400 250" aria-hidden="true">
+      <path class="c-axis" d="M60 205H350M60 205V45"/>
+      <rect class="c-card" x="84" y="140" width="34" height="65" rx="3"/><rect class="c-card" x="134" y="112" width="34" height="93" rx="3"/><rect class="c-card" x="184" y="124" width="34" height="81" rx="3"/><rect class="c-card c-hi" x="234" y="78" width="34" height="127" rx="3"/><rect class="c-card" x="284" y="96" width="34" height="109" rx="3"/>
+      <path class="c-line" d="M101 128 L151 100 L201 112 L251 64 L301 84"/>
+    </svg>
+  {%- else -%}
+    <svg viewBox="0 0 400 250" aria-hidden="true">
+      <rect class="c-panel" x="30" y="100" width="76" height="50" rx="8"/>
+      <path class="c-panel" d="M168 85 L208 125 L168 165 L128 125 Z"/>
+      <rect class="c-card c-hi" x="262" y="56" width="96" height="46" rx="8"/>
+      <rect class="c-panel" x="262" y="148" width="96" height="46" rx="8"/>
+      <path class="c-line" d="M106 125H128M208 125 C 235 125, 235 79, 262 79M208 125 C 235 125, 235 171, 262 171"/>
+    </svg>
+  {%- endif -%}
+</div>
