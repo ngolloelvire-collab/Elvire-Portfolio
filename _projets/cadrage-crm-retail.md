@@ -9,9 +9,8 @@ outils: [Instagram, Excel, Canva]
 themes: [Gestion de projet, Audit digital]
 motif: tableau
 liens:
-   -texte: ouvrir et découvrir le projet
-   url: "https://canva.link/5xxo4i1hnezg5lk"
-
+  - texte: Ouvrir et découvrir le projet
+    url: "https://canva.link/5xxo4i1hnezg5lk"
 ---
 
 ## Le problème
