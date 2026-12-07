@@ -1,12 +1,12 @@
 ---
-title: Cadrer le déploiement d'un CRM pour un retailer
-resume: "Une mission de cadrage complète sur un cas réaliste : unifier les ventes en boutique et en ligne d'une enseigne grâce à un CRM."
+title: Audit digital de H Beauty
+resume: "Réalisation d’un audit digital pour accompagner H Beauty, jeune entreprise du secteur de la beauté, dans le développement de sa présence en ligne et la structuration de son activité. La mission a consisté à analyser sa communication digitale et son parcours client, recueillir et prioriser les besoins, puis formuler des recommandations concrètes : optimisation d’Instagram, stratégie de contenu, plan d’action avec KPI et sélection d’outils adaptés à son budget."
 ordre: 3
-statut: En cours
-periode: "Novembre – décembre 2026"
-role: "Cadrage, modélisation des processus, rédaction des livrables"
-outils: [BPMN, draw.io, Excel, PowerPoint]
-themes: [Gestion de projet, Expérience client]
+statut: En Ligne
+periode: "2026"
+role: "Diagnostic digital, recueil et priorisation des besoins, élaboration de recommandations, conception du plan d’action et des KPI, sélection d’outils digitaux adaptés."
+outils: [Instagram, Excel, Canva]
+themes: [Gestion de projet, Audit digital]
 motif: flux
 ---
 
