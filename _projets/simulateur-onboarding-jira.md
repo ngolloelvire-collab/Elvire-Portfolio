@@ -10,7 +10,7 @@ themes: [Expérience client, Gestion de projet]
 motif: tableau
 liens:
   - texte: Ouvrir et découvrir le projet
-    url: "https://[canva.link/ugpotxyhxypnzlt]"
+    url: "https://canva.link/ugpotxyhxypnzlt]"
 ---
 
 ## Le problème
@@ -26,11 +26,3 @@ CoffeeCo faisait face à une baisse de ses ventes en magasin en Chine, dans un m
 ## Ce que ça montre
 
 Ce projet relie l’analyse stratégique à l’action : comprendre les besoins des clients, identifier les leviers de personnalisation et mesurer leur impact commercial. Une transformation digitale pertinente ne repose pas seulement sur de nouvelles fonctionnalités, mais sur leur capacité à améliorer l’expérience client et les résultats de l’entreprise.
-
-## Résultats et retours
-
-[À compléter : nombre de personnes qui l'ont testé, retours reçus, ce que vous avez modifié ensuite. Si le simulateur vous a servi en entretien, racontez-le ici.]
-
-## Ce que je ferais différemment
-
-[À compléter : une limite honnête du projet et ce que vous amélioreriez.]
