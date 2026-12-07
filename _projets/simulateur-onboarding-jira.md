@@ -9,7 +9,7 @@ outils: [Excel, Powerpoint, Canva, Trello]
 themes: [Expérience client, Gestion de projet]
 motif: tableau
 liens:
-  - texte: Essayer le simulateur
+  - texte: Ouvrir et découvrir le projet
     url: "https://[canva.link/ugpotxyhxypnzlt]"
 ---
 
