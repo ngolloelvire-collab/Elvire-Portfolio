@@ -1,31 +1,31 @@
 ---
-title: Simulateur d'onboarding Jira
-resume: "Un outil interactif qui guide une équipe dans ses premiers pas sur Jira, pour faciliter l'adoption d'un nouvel outil de gestion de projet."
+title: Transformation digitale de Coffee Co - BCG Job Simulaion
+resume: "Analyse et recommandations de transformation digitale pour CoffeeCo (simulation BCG) : benchmark d’applications mobiles, optimisation du parcours client, conception de fonctionnalités de personnalisation et évaluation de leur impact commercial et financier."
 ordre: 1
 statut: En ligne
 periode: "[2026]"
-role: "Conception, rédaction des parcours, prototypage avec l'IA"
-outils: [Lovable, IA générative, Jira]
-themes: [IA, Conduite du changement, Gestion de projet]
+role: "Analyse des enjeux, benchmark concurrentiel, optimisation du parcours client, recommandations de personnalisation et évaluation de leur impact commercial et financier"
+outils: [Excel, Powerpoint, Canva, Trello]
+themes: [Expérience client, Gestion de projet]
 motif: tableau
 liens:
   - texte: Essayer le simulateur
-    url: "https://[lien-vers-le-simulateur]"
+    url: "https://[canva.link/ugpotxyhxypnzlt]"
 ---
 
 ## Le problème
 
-Quand une équipe passe à Jira, les premières semaines décident souvent de l'adoption : vocabulaire inconnu (epic, sprint, backlog), peur de « casser » quelque chose, et formations trop théoriques. Résultat, l'outil est contourné et les tableaux restent vides.
+CoffeeCo faisait face à une baisse de ses ventes en magasin en Chine, dans un marché saturé et marqué par une concurrence accrue des acteurs digitaux. L’entreprise peinait également à exploiter les données clients pour proposer des expériences personnalisées. Résultat : un parcours d’achat peu fluide, des temps d’attente, un manque de reconnaissance des préférences clients et des difficultés à renforcer l’engagement et la fidélisation.
 
 ## Ma démarche
 
-- **Partir des situations réelles** : j'ai listé les gestes du quotidien d'un nouvel utilisateur (créer un ticket, le déplacer, comprendre un sprint) plutôt que les fonctionnalités de l'outil.
-- **Apprendre en faisant** : chaque étape du simulateur demande une action, avec un retour immédiat, dans un environnement où l'on ne risque rien.
-- **Prototyper vite avec l'IA** : j'ai construit le simulateur avec Lovable, ce qui m'a permis de tester plusieurs versions du parcours en quelques jours.
+- **Comprendre le marché et les enjeux** : j’ai étudié le contexte concurrentiel de CoffeeCo et réalisé un benchmark d’applications mobiles de référence, notamment celles de Starbucks et Luckin Coffee, pour identifier les leviers d’engagement client.
+- **Analyser l'expérience client et identifier les pistes d'amélioration** : j’ai examiné les irritants du parcours d’achat, hiérarchisé les besoins et proposé des fonctionnalités de personnalisation pour améliorer l’expérience et encourager les achats.
+- **Evaluer les solutions et préparer leur déploiement** : j’ai analysé les résultats de deux expérimentations commerciales, comparé leur impact sur les ventes et la rentabilité, puis traduit les recommandations en Epics et User Stories pour organiser un prochain sprint agile.
 
 ## Ce que ça montre
 
-Ce projet relie deux sujets que l'on sépare trop souvent : l'outil et l'adoption. Un bon déploiement ne s'arrête pas à la configuration ; il prévoit comment les équipes vont apprendre.
+Ce projet relie l’analyse stratégique à l’action : comprendre les besoins des clients, identifier les leviers de personnalisation et mesurer leur impact commercial. Une transformation digitale pertinente ne repose pas seulement sur de nouvelles fonctionnalités, mais sur leur capacité à améliorer l’expérience client et les résultats de l’entreprise.
 
 ## Résultats et retours
 
