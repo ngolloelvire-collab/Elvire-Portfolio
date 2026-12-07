@@ -10,7 +10,7 @@ themes: [Expérience client, Gestion de projet]
 motif: tableau
 liens:
   - texte: Ouvrir et découvrir le projet
-    url: "https://canva.link/ugpotxyhxypnzlt]"
+    url: "https://canva.link/ugpotxyhxypnzlt"
 ---
 
 ## Le problème
