@@ -7,23 +7,23 @@ periode: "2026"
 role: "Diagnostic digital, recueil et priorisation des besoins, élaboration de recommandations, conception du plan d’action et des KPI, sélection d’outils digitaux adaptés."
 outils: [Instagram, Excel, Canva]
 themes: [Gestion de projet, Audit digital]
-motif: flux
+motif: tableau
+liens:
+   -texte: ouvrir et découvrir le projet
+   url: "https://canva.link/5xxo4i1hnezg5lk"
+
 ---
 
-*Projet en cours de réalisation. Cette page sera complétée au fil de l'avancement.*
+## Le problème
 
-## Le brief
+H Beauty était une jeune entreprise en phase de lancement qui peine à développer sa visibilité et à attirer ses premières clientes au-delà de son entourage. Malgré une présence sur Instagram, celle-ci ne générait pas encore de réservations. Le projet est donc né du besoin de structurer sa communication digitale, d'améliorer l'acquisition de clientes et de mettre en place des outils simples pour accompagner le développement de son activité.
 
-Une enseigne de prêt-à-porter de taille moyenne vend en boutique et en ligne, mais ses données clients sont éclatées entre la caisse, le site e-commerce et des fichiers Excel. La direction veut un CRM pour reconnaître un client sur tous les canaux et personnaliser la relation.
+## Ma démarche
 
-## Les livrables prévus
+1. **Analyser l'existant** : J’ai réalisé un diagnostic de la présence digitale de H Beauty, en examinant son compte Instagram, son identité visuelle, ses contenus et son organisation actuelle afin d’identifier les points forts et les axes d’amélioration.
+2. **Identifier et prioriser les besoins** : J’ai échangé avec la dirigeante pour comprendre ses difficultés et ses objectifs, puis formalisé les besoins en distinguant les priorités : développer la visibilité, attirer de nouvelles clientes et structurer progressivement la gestion de l’activité.
+3. **Construire des solutions adaptées** : J’ai élaboré des recommandations opérationnelles autour de la communication digitale, proposé un plan d’action sur huit semaines avec des KPI mesurables et sélectionné des outils accessibles et adaptés au budget de l’entreprise.
 
-1. **Note de cadrage** : objectifs, périmètre, parties prenantes, risques et indicateurs de succès.
-2. **Cartographie des processus** AS-IS / TO-BE en BPMN, de la création de la fiche client au programme de fidélité.
-3. **Backlog** de 15 user stories priorisées, avec critères d'acceptation.
-4. **Matrice RACI** et plan de conduite du changement pour les équipes en boutique.
-5. **Support de restitution** de dix slides pour la direction.
+## Ce que ça montre
 
-## Ce que ce projet doit démontrer
-
-Les compétences demandées dans les offres de consultant junior en transformation : recueil des besoins, modélisation de processus, expression de besoin et production de livrables clairs.
+Ce projet montre que je suis capable de conduire une démarche de conseil de bout en bout : analyser une situation existante, recueillir et prioriser les besoins, identifier les problématiques métier et formuler des recommandations concrètes à travers un plan d’action et des indicateurs de performance adaptés.
