@@ -1,28 +1,27 @@
 ---
-title: Audit IA d'un service client e-commerce
-resume: "Cartographier un processus métier, repérer où l'IA fait gagner du temps, puis le prouver avec un prototype."
+title: Campus Nomads – Projet entrepreneurial de plateforme d’information étudiante
+resume: "Conception et développement d’un site web dédié à l’accompagnement des étudiants internationaux souhaitant poursuivre leurs études et s’installer en France. L’objectif est de créer une ressource de référence centralisant des conseils pratiques sur les démarches administratives, le logement et l’intégration à la vie étudiante."
 ordre: 4
-statut: À venir
-periode: "Janvier 2027"
-role: "Analyse de processus, priorisation des cas d'usage, prototypage"
-outils: [BPMN, n8n, IA générative]
-themes: [IA, Data, Expérience client]
+statut: En cours
+periode: "2025"
+role: "Cadrage du projet entrepreneurial, conception de l’expérience utilisateur (UX/UI), création et développement du site WordPress, gestion des évolutions et pilotage de la stratégie de développement."
+outils: [Wordpress, Canva, IA générative]
+themes: [IA, UX/UI Design, Gestion de projet]
 motif: barres
 ---
 
 *Projet prévu. Cette page présente la démarche ; les résultats seront publiés à la fin du projet.*
 
-## La question
+## Le problèmee
 
-Un e-commerçant reçoit chaque jour des demandes clients répétitives : suivi de commande, retours, disponibilité. Où l'IA peut-elle réellement faire gagner du temps, et où vaut-il mieux s'abstenir ?
+Les étudiants internationaux souhaitant venir étudier en France doivent souvent rechercher des informations fiables sur les démarches administratives, le logement, les études et leur installation. Ces informations sont dispersées sur différents sites et parfois difficiles à comprendre. Comment leur faciliter l’accès à ces ressources et les accompagner dans leur parcours grâce à une plateforme centralisée et accessible ?
 
 ## La démarche
 
-1. **Cartographier** le traitement d'une demande, de la réception à la réponse.
-2. **Lister et noter** les cas d'usage IA possibles selon leur valeur et leur effort de mise en œuvre.
-3. **Prototyper** le cas le plus prometteur, avec une démonstration vidéo de deux minutes.
-4. **Estimer** le temps gagné et les risques : qualité des réponses, données personnelles, adoption par l'équipe.
+1. **Partir de mon expérience pour identifier les besoins** En tant qu’étudiante étrangère en France, je me suis appuyée sur mon propre parcours pour identifier les difficultés rencontrées lors de la recherche d’informations, des démarches administratives, de la recherche de logement et de l’intégration. Cette expérience m’a permis de mieux cerner les besoins auxquels Campus Nomads souhaite répondre.
+2. **Structurer le concept et concevoir l’expérience utilisateur** J’ai défini les objectifs du projet, identifié les principales thématiques à couvrir et imaginé une organisation des contenus permettant aux étudiants d’accéder facilement aux informations utiles selon leur situation et leur parcours.
+3. **Concevoir et développer le site web** J’ai créé le site avec WordPress, continue de travailler sur son interface et je réalise moi-même toutes les modifications afin de donner forme au projet et de poser les bases d’une future plateforme de ressources dédiée aux étudiants internationaux.
 
 ## Ce que ce projet doit démontrer
 
-Que la transformation IA se pilote comme n'importe quel projet : un problème précis, des critères de choix et une preuve concrète avant d'investir.
+Ce projet démontre ma capacité à partir d’un besoin utilisateur concret, à structurer une vision digitale et à la traduire en une solution web, en mobilisant une approche centrée sur l’expérience utilisateur et la gestion de projet.
