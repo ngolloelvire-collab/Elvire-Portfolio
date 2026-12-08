@@ -13,7 +13,7 @@ liens:
     url: "https://campusnomads.wordpress.com/?_gl=1*s9thmy*_gcl_au*NzYxNDg0NzE1LjE3ODA4Mzg2NTg."
 ---
 
-![Présentation du projet Campus Nomads](/assets/campus-nomads.png)
+![Présentation du projet Campus Nomads]({{ '/assets/Campus Nomads.PNG' | relative_url }})
 
 ## Le problème
 
