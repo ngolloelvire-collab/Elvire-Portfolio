@@ -8,6 +8,7 @@ role: "Analyse des enjeux, benchmark concurrentiel, optimisation du parcours cli
 outils: [Excel, Powerpoint, Canva, Trello]
 themes: [Expérience client, Gestion de projet]
 motif: tableau
+image: "/assets/BCG job simulation.PNG"
 liens:
   - texte: Ouvrir et découvrir le projet
     url: "https://canva.link/ugpotxyhxypnzlt"
