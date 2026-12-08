@@ -9,7 +9,7 @@ outils: [Lovable, IA générative]
 themes: [IA, Gestion de projet]
 motif: Suivi des demandes
 liens:
-  - texte: Discuter avec l'assistant
+  - texte: Ouvrir et découvrir le projet
     url: "https://pixel-perfect-replay-42796.lovable.app"
 ---
 
