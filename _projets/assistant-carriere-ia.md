@@ -1,5 +1,5 @@
 ---
-title: Prototype : ClientFlow
+title: "Prototype : ClientFlow"
 resume: "Conception d’un outil de gestion des demandes clients pour un cabinet de conseil, permettant de centraliser les demandes, suivre leur avancement, visualiser leur niveau de priorité et piloter la charge de travail des consultants grâce à un tableau de bord interactif. Prototype réalisé avec Lovable."
 ordre: 2
 statut: En ligne
