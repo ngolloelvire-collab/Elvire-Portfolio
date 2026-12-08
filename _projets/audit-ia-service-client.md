@@ -13,6 +13,8 @@ liens:
     url: "https://campusnomads.wordpress.com/?_gl=1*s9thmy*_gcl_au*NzYxNDg0NzE1LjE3ODA4Mzg2NTg."
 ---
 
+![Présentation du projet Campus Nomads](/assets/campus-nomads.png)
+
 ## Le problème
 
 Les étudiants internationaux souhaitant venir étudier en France doivent souvent rechercher des informations fiables sur les démarches administratives, le logement, les études et leur installation. Ces informations sont dispersées sur différents sites et parfois difficiles à comprendre. Comment leur faciliter l’accès à ces ressources et les accompagner dans leur parcours grâce à une plateforme centralisée et accessible ?
