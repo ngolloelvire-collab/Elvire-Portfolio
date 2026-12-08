@@ -8,6 +8,7 @@ role: "Diagnostic digital, recueil et priorisation des besoins, élaboration de 
 outils: [Instagram, Excel, Canva]
 themes: [Gestion de projet, Audit digital]
 motif: tableau
+image: "/assets/HBeauty.PNG"
 liens:
   - texte: Ouvrir et découvrir le projet
     url: "https://canva.link/5xxo4i1hnezg5lk"
