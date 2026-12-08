@@ -8,6 +8,7 @@ role: "Conception, rédaction du contenu, prototypage"
 outils: [Lovable, IA générative]
 themes: [IA, Gestion de projet]
 motif: Suivi des demandes
+image: "/assets/Clientflow.PNG"
 liens:
   - texte: Ouvrir et découvrir le projet
     url: "https://pixel-perfect-replay-42796.lovable.app"
