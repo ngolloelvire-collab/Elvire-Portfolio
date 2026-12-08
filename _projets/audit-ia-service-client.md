@@ -7,10 +7,11 @@ periode: "2025"
 role: "Cadrage du projet entrepreneurial, conception de l’expérience utilisateur (UX/UI), création et développement du site WordPress, gestion des évolutions et pilotage de la stratégie de développement."
 outils: [Wordpress, Canva, IA générative]
 themes: [IA, UX/UI Design, Gestion de projet]
-motif: barres
+motif: tableau
+liens:
+  - texte: Voir l'aperçu de la page d'accueil
+    url: "https://campusnomads.wordpress.com/?_gl=1*s9thmy*_gcl_au*NzYxNDg0NzE1LjE3ODA4Mzg2NTg."
 ---
-
-*Projet prévu. Cette page présente la démarche ; les résultats seront publiés à la fin du projet.*
 
 ## Le problèmee
 
