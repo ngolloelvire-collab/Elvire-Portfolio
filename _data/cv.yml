@@ -9,11 +9,10 @@ titre: "Consultante junior Transformation digitale & Gestion de projet"
 specialites: "AMOA, Agile (PSM I), IA appliquée, retail et expérience client"
 
 profil: >-
-  Diplômée du master Management des stratégies digitales de Grenoble École de
-  Management, j'ai cadré et piloté des projets digitaux en alternance : refonte
-  de site, déploiement produit, parcours omnicanaux pour plus de 200 clients B2B.
-  Ancienne journaliste, je sais recueillir un besoin, synthétiser et rendre une
-  transformation lisible. Je prototype aussi des outils avec l'IA.
+  Titulaire d’un Master 2 en Management des stratégies digitales de Grenoble École de Management, 
+  j’ai acquis une première expérience dans la coordination et le suivi de projets digitaux, du recueil des besoins à la formalisation fonctionnelle et au suivi des livrables. 
+  Mes expériences m’ont permis de développer des compétences en analyse, gestion de projet et coordination d’interlocuteurs métiers et techniques. 
+  Je souhaite aujourd’hui mettre ces compétences au service de missions de transformation digitale, d’AMOA et de Scrum Master junior, en contribuant à la conception et à la mise en œuvre de solutions adaptées aux besoins des organisations.
 
 experiences:
   - poste: "Chargée de projets digitaux"
@@ -21,23 +20,27 @@ experiences:
     contexte: "Alternance, Marseille"
     dates: "nov. 2025 – [oct.] 2026"
     points:
-      - "**Cadrage de la refonte du site vitrine** : recueil des besoins auprès de [6] interlocuteurs métier, rédaction de [25] user stories et spécifications, analyse d'impacts."
-      - "**Pilotage du projet Wantaid jusqu'au déploiement** : planning, suivi de [12] livrables, animation de [8] ateliers de cadrage avec l'équipe technique."
-      - "**Performance digitale** : analyse Google Search Console et [5] recommandations mises en œuvre, soit [+20 %] de clics organiques."
+      - "**Cadrage fonctionnel et expression des besoins** : recueil et formalisation des besoins utilisateurs, rédaction des spécifications fonctionnelles dans le cadre de la refonte du site vitrine et du développement de l'application mobile Wantaid, en lien avec les parties prenantes métier et techniques."
+      - "**Pilotage et coordination de projets digitaux** : planification des activités, suivi de l'avancement et des livrables, organisation et animation des points d'étape avec les prestataires et les équipes internes, jusqu'au déploiement de l'application Wantaid."
+      - "**Tests utilisateurs et amélioration continue** : organisation et animation de plus de 10 ateliers de test de l'application Wantaid, collecte des retours utilisateurs et contribution à l'identification des ajustements fonctionnels."
+       - "**Performance digitale et reporting** : suivi du trafic et de la visibilité du site via Google Search Console, optimisation SEO des contenus via Jalis, identification des axes d'amélioration et production de supports de pilotage, de reporting et de communication projet."
   - poste: "Chargée de projet e-commerce & expérience client"
     entreprise: "Olio Benvenuti"
     contexte: "Stage alterné, Grenoble"
     dates: "nov. 2024 – juin 2025"
     points:
-      - "**Solutions omnicanales** cadrées pour plus de 200 clients B2B, du diagnostic à la recommandation."
-      - "**Diagnostic des parcours e-commerce** et benchmark de [8] concurrents : [10] recommandations, dont [4] mises en œuvre."
-      - "**Pilotage de la plateforme** : back-office ([300] références) et suivi opérationnel."
+      - "**Analyse de marché et des besoins clients** : étude des attentes des clients B2B, analyse des opportunités commerciales et contribution à l'adaptation de l'offre aux besoins identifiés."
+      - "**Prospection et développement commercial** : qualification de plus de 200 prospects B2B et des opportunités commerciales."
+      - "**Benchmark et veille concurrentielle** : réalisation d'analyses comparatives des acteurs du marché et de leurs parcours digitaux afin d'identifier les bonnes pratiques et les leviers d'amélioration de la stratégie commerciale et digitale."
+      - "**Gestion et optimisation e-commerce** : participation au pilotage de l'activité e-commerce, administration du back-office, mise à jour des contenus et des références produits et contribution à l'amélioration de l'expérience client."
   - poste: "Chargée de projets médias"
     entreprise: "CRTV News"
     contexte: "Yaoundé"
     dates: "juil. – oct. 2023"
     points:
-      - "Coordination de [4] projets transverses entre rédaction, technique et production, livrés dans les délais."
+      - "**Coordination de projets transverses** : participation à la coordination de projets médias impliquant les équipes rédactionnelles, techniques et de production."
+      - "**Planification et suivi opérationnel** : organisation des activités, suivi des échéances et des livrables, coordination des intervenants et reporting régulier de l'avancement des projets."
+      - "**Production de contenus et communication** : contribution à la réalisation de contenus multimédias (articles, reportages et magazines télévisés), en veillant à leur cohérence éditoriale, à leur qualité et au respect des délais."   
 
 formation:
   - diplome: "Master Management des stratégies digitales"
@@ -54,16 +57,18 @@ competences:
   - groupe: "Gestion de projet"
     items: ["Cadrage", "Expression de besoin", "AMOA", "Agile / Scrum", "User stories", "Backlog", "PMO et reporting", "Conduite du changement"]
   - groupe: "Outils"
-    items: ["Jira", "Azure DevOps", "Confluence", "Trello", "Excel (TCD)", "PowerPoint", "Google Search Console", "WordPress"]
+    items: ["Jira", "Azure DevOps", "Confluence", "Trello", "Excel", "PowerPoint", "Google Search Console", "WordPress", "Suite Microsoft" ]
   - groupe: "IA et no-code"
-    items: ["Lovable", "ChatGPT", "Claude", "Prototypage d'outils internes"]
+    items: ["Lovable", "ChatGPT", "Claude"]
 
 langues:
   - langue: "Français"
     niveau: "Langue maternelle"
   - langue: "Anglais"
-    niveau: "C1 [score TOEIC]"
+    niveau: "B2"
 
 certifications:
   - "Professional Scrum Master I (PSM I)"
+  - "BCG Digital Transformation"
+  - "BCG Strategy Consulting"
   - "GEM Business English Communicator"
